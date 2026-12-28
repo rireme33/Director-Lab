@@ -17,6 +17,8 @@ Every demo is one self-contained HTML file. It works offline after download and 
 
 ## Install the skill
 
+Example: [Solo Business Simulator](demos/solo-business-simulator.html) lets you adjust monthly leads, conversion rate, and offer price to explore a ¥1,000,000 monthly revenue target.
+
 Copy `skills/interactive-director/` into the skills directory used by your coding agent, or point the agent at this repository. Then ask:
 
 ```text

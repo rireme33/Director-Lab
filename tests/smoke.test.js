@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 const root = path.join(__dirname, '..');
-const demos = ['orbit-lab.html', 'subscription-growth.html', 'sorting-algorithms.html', 'queue-lab.html'];
+const demos = ['orbit-lab.html', 'subscription-growth.html', 'sorting-algorithms.html', 'queue-lab.html', 'solo-business-simulator.html'];
 for (const file of demos) {
   const p = path.join(root, 'demos', file);
   const html = fs.readFileSync(p, 'utf8');

@@ -1,3 +1,8 @@
+---
+name: interactive-director
+description: Turn a topic, article, or concept into a self-contained interactive HTML explainer using vanilla HTML, CSS, and JavaScript.
+---
+
 # Interactive Director
 
 Turn a topic, article, or concept into a browser-native interactive explainer.
